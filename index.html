@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<body>
+
+    <nav>
+        <h2>HealthCare+</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h1>Welcome to my Healthcare Website</h1>
+        <p>Providing quality healthcare services for everyone.</p>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are a trusted healthcare provider offering professional medical services.</p>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>General Checkups</li>
+            <li>Emergency Care</li>
+            <li>Consultation</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@healthcare.com</p>
+        <p>Phone: +123 456 789</p>
+    </section>
+
+    <section id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" required></textarea>
+
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<section id="testimonials">
+  <h2>What Our Patients Say</h2>
+  <blockquote>
+    "The doctors were caring and professional. Highly recommend!"
+  </blockquote>
+  <blockquote>
+    "Quick service and friendly staff."
+  </blockquote>
+</section>
+
+<section id="appointments">
+  <h2>Book an Appointment</h2>
+  <form>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="date">Preferred Date:</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="time">Preferred Time:</label>
+    <input type="time" id="time" name="time" required>
+
+    <label for="service">Service:</label>
+    <select id="service" name="service" required>
+      <option value="">-- Select a Service --</option>
+      <option value="checkup">General Checkup</option>
+      <option value="emergency">Emergency Care</option>
+      <option value="consultation">Consultation</option>
+    </select>
+
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+document.querySelector("form").addEventListener("submit", function(e) {
+  const email = document.querySelector("#email").value;
+  if (!email.includes("@")) {
+    alert("Please enter a valid email address.");
+    e.preventDefault();
+  }
+});
+
+<footer>
+  <p>&copy; 2026 HealthCare+</p>
+  <p>Email: info@healthcareplus.com | Phone: (592) 123-4567</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>
